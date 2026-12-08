@@ -2,78 +2,77 @@
 
 # Italo Matheus
 
-### Desenvolvedor de Software | Sistemas Organizacionais | Automação
+### Desenvolvedor de Software | Full Stack | Automação e Infraestrutura
 
-**Transformo necessidades operacionais em soluções digitais.**
+Construo soluções digitais para organizar processos, automatizar rotinas e resolver problemas reais.
 
-[![GitHub](https://img.shields.io/badge/GitHub-italomatheus355-181717?style=flat-square&logo=github)](https://github.com/italomatheus355)
-![Localização](https://img.shields.io/badge/Belém-PA%20%7C%20Brasil-245A75?style=flat-square)
+[![GitHub](https://img.shields.io/badge/GitHub-italomatheus355-181717?style=for-the-badge&logo=github)](https://github.com/italomatheus355)
+![Localização](https://img.shields.io/badge/Belém-PA%20%7C%20Brasil-245A75?style=for-the-badge)
 
 </div>
 
 ---
 
-## Perfil
+## Sobre mim
 
-Profissional de Tecnologia da Informação com experiência prática em **desenvolvimento de sistemas, automação de processos e infraestrutura de TI**. Meu foco é construir soluções que organizem operações, simplifiquem atividades e contribuam para a eficiência de ambientes institucionais e organizacionais.
+Sou profissional de Tecnologia da Informação e estudante de **Análise e Desenvolvimento de Sistemas**, com experiência prática em suporte técnico, infraestrutura, redes e administração de ambientes Linux e Windows.
 
-Minha experiência reúne desenvolvimento web, administração de ambientes Linux e Windows, redes TCP/IP, suporte técnico e criação de ferramentas para padronizar rotinas. Atualmente, direciono minha trajetória para o desenvolvimento de software, com interesse especial em sistemas de gestão, integração de processos e soluções orientadas a necessidades reais.
+Tenho direcionado minha carreira para o **desenvolvimento de software**, unindo a experiência em operações de TI à criação de aplicações web e ferramentas de automação. Gosto de entender o problema, estruturar uma solução e documentar o que foi desenvolvido.
 
-## Áreas de atuação
+Meu foco é evoluir em desenvolvimento Full Stack, APIs, bancos de dados e automação de processos.
 
-- **Desenvolvimento de software:** aplicações web, lógica de programação, componentes e APIs.
-- **Sistemas organizacionais:** digitalização de rotinas, centralização de informações e apoio a processos administrativos.
-- **Automação:** scripts e ferramentas para reduzir tarefas repetitivas e padronizar procedimentos.
-- **Infraestrutura e redes:** ambientes Linux e Windows, servidores, suporte e redes TCP/IP.
-- **Banco de dados:** SQL, PostgreSQL e organização de dados relacionais.
+## Competências técnicas
 
-## Tecnologias
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=222)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-</div>
+| Área | Tecnologias e conhecimentos |
+|---|---|
+| Front-end | React, TypeScript, JavaScript, HTML, CSS, Vite, Tailwind CSS |
+| Back-end | Node.js, Express, APIs REST |
+| Banco de dados | SQLite, SQL |
+| Automação | Bash, Shell Script |
+| Sistemas e infraestrutura | Ubuntu, Linux, Windows, redes TCP/IP |
+| Ferramentas | Git, GitHub |
 
 ## Projetos em destaque
 
-### SISGO — Sistema de Gerenciamento Organizacional
+### [SISTOLDA — Sistema de Controle Operacional](https://github.com/italomatheus355/sistolda)
 
-Sistema voltado à digitalização e centralização de processos administrativos e operacionais em ambiente institucional. Reúne módulos para gerenciamento de chaves, veículos, visitantes e materiais, com o objetivo de organizar registros, padronizar fluxos de trabalho e ampliar a rastreabilidade das atividades.
+Aplicação web voltada à organização e digitalização de processos administrativos e operacionais. O projeto reúne módulos de gerenciamento, controle de movimentações, usuários e histórico de atividades.
 
-**Tecnologias:** JavaScript · React · Node.js · PostgreSQL
+**Stack:** React · TypeScript · Node.js · Express · SQLite
 
-### Framework de Automação e Padronização de Ambientes Linux
+**O que demonstra:** desenvolvimento de interface, integração front-end/back-end, APIs, persistência de dados e organização de regras de negócio.
 
-Ferramenta desenvolvida em Bash para automatizar procedimentos técnicos de preparação, configuração e manutenção de ambientes Linux, com foco em Ubuntu. A iniciativa busca reunir rotinas administrativas em um fluxo padronizado, reduzir intervenções manuais e tornar a execução das tarefas mais consistente.
+### [Ubuntu Automation](https://github.com/italomatheus355/ubuntu-automation)
 
-**Tecnologias:** Bash · Shell Script · Ubuntu · Linux
+Projeto em Bash para automatizar tarefas administrativas em ambientes Ubuntu/Linux, com estrutura modular e execução orientada por menu.
 
-## Experiência e direcionamento
+**Stack:** Bash · Shell Script · Ubuntu · Dialog
 
-Atuação profissional em ambiente institucional, na **Marinha do Brasil**, com experiência em atividades de Tecnologia da Informação relacionadas a infraestrutura, redes, administração de sistemas, suporte e automação.
+**O que demonstra:** automação, administração Linux, organização modular de scripts e padronização de procedimentos.
 
-Busco oportunidades na área de **desenvolvimento de software**, especialmente em desenvolvimento web e full stack, sem deixar de integrar minha experiência em infraestrutura e processos organizacionais à construção de soluções.
+## Formação
+
+**Análise e Desenvolvimento de Sistemas** — em andamento.
+
+## Experiência profissional
+
+Experiência em Tecnologia da Informação em ambiente institucional, com atividades relacionadas a suporte técnico, infraestrutura, redes, administração de sistemas e automação de rotinas.
+
+Essa vivência fortalece minha capacidade de analisar necessidades operacionais, identificar oportunidades de melhoria e transformar processos em soluções práticas.
+
+## Objetivo profissional
+
+Busco oportunidades em **Desenvolvimento de Software**, especialmente nas áreas de desenvolvimento web, Full Stack e back-end. Também tenho interesse em automação e infraestrutura, áreas nas quais já possuo experiência prática.
 
 ## Contato
 
-- **GitHub:** [github.com/italomatheus355](https://github.com/italomatheus355)
-- **LinkedIn:** [Acesse meu perfil](https://www.linkedin.com/)
-- **Localização:** Belém, Pará — Brasil
+- GitHub: [github.com/italomatheus355](https://github.com/italomatheus355)
+- Localização: Belém — Pará, Brasil
 
 ---
 
 <div align="center">
 
-*Tecnologia com propósito: sistemas melhores, processos mais simples.*
+*Tecnologia com propósito. Código organizado. Soluções que funcionam.*
 
 </div>
